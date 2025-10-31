@@ -1,0 +1,201 @@
+/* .intro {
+  background-color: #eaf3ff;
+  padding: 60px 10%;
+}
+
+.intro-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.intro-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.intro-content {
+  flex: 1;
+  max-width: 550px;
+}
+
+.intro-content h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #4b70e2;
+  margin-bottom: 20px;
+}
+
+.intro-content p {
+  font-size: 1.05rem;
+  color: #2e3b4e;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.intro-stats {
+  display: flex;
+  gap: 60px;
+}
+
+.intro-stats h2 {
+  font-size: 2rem;
+  color: #4b70e2;
+  margin-bottom: 5px;
+}
+
+.intro-stats p {
+  color: #3b506b;
+  font-size: 1rem;
+}
+
+@media (max-width: 900px) {
+  .intro-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro-stats {
+    justify-content: center;
+  }
+}
+
+
+.intro-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background-color: #0074d9;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 116, 217, 0.3);
+}
+
+.intro-btn:hover {
+  background-color: #005fa3;
+  box-shadow: 0 6px 20px rgba(0, 95, 163, 0.4);
+  transform: translateY(-2px);
+} */
+
+/* ==== Intro Section Styling ==== */
+.intro {
+  background-color: #f4f8ff;
+  padding: 90px 8%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 60px;
+  max-width: 1200px;
+}
+
+/* ==== Left Side (Image) ==== */
+.image-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-box:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 40px rgba(0, 116, 217, 0.3);
+}
+
+.image-box img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 20px;
+  display: block;
+}
+
+/* ==== Right Side (Text Content) ==== */
+.intro-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+.intro-title {
+  font-size: 2.2rem;
+  color: #003366;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.intro-desc {
+  color: #4c637a;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+/* ==== Stats ==== */
+.intro-stats {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.stat-box h2 {
+  font-size: 2rem;
+  color: #0074d9;
+  margin-bottom: 5px;
+}
+
+.stat-box p {
+  color: #4c637a;
+  font-weight: 500;
+}
+
+/* ==== Button ==== */
+.intro-btn {
+  display: inline-block;
+  padding: 14px 34px;
+  background: linear-gradient(135deg, #0074d9, #005fa3);
+  color: #fff;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(0, 116, 217, 0.3);
+  transition: all 0.3s ease;
+}
+
+.intro-btn:hover {
+  background: linear-gradient(135deg, #005fa3, #004d87);
+  box-shadow: 0 8px 25px rgba(0, 95, 163, 0.4);
+  transform: translateY(-2px);
+}
+
+/* ==== Responsive ==== */
+@media (max-width: 900px) {
+  .intro-wrapper {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .intro-stats {
+    justify-content: center;
+  }
+
+  .image-box img {
+    max-width: 90%;
+  }
+}

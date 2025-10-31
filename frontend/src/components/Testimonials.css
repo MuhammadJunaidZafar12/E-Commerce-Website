@@ -1,0 +1,110 @@
+.testimonials {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  overflow: hidden;
+}
+
+.testimonials-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* --- SLIDER --- */
+.testimonial-slider {
+  overflow: hidden;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.testimonial-inner {
+  display: flex;
+  justify-content: center;
+  /* smoother transition: cubic-bezier gives natural acceleration/deceleration */
+  transition: transform 1s cubic-bezier(0.65, 0, 0.35, 1),
+              opacity 0.8s ease-in-out;
+}
+
+/* Each Card */
+.testimonial-card {
+  box-sizing: border-box;
+  padding: 20px;
+  margin: 10px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  flex-shrink: 0;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.review {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.name {
+  font-weight: 600;
+  color: #333;
+  font-size: 1rem;
+}
+
+/* --- DOTS --- */
+.dots {
+  margin-top: 25px;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background-color: #4b70e2;
+  transform: scale(1.3);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 900px) {
+  .testimonial-card {
+    margin: 8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonial-card {
+    margin: 5px;
+    padding: 15px;
+  }
+
+  .testimonials-title {
+    font-size: 1.6rem;
+  }
+
+  .review {
+    font-size: 0.9rem;
+  }
+}
